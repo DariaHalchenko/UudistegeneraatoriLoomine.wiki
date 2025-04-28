@@ -18,3 +18,12 @@ Koodi ülesehitus (eraldi funktsioonid: menüü, genereerimine, uudiste lisamine
 **Kvaliteetne Töö( Quality Work):**
 Meie uudisgeneraator on lihtne, hõlpsasti kasutatav ja kasutajasõbralik tööriist, mis võimaldab teil kiiresti luua juhuslikke uudiseid valitud teemal. Oleme rakenduse kujundanud nii, et seda saab hõlpsasti kasutada, täiendada ja muuta. Rakendus on loodud nii, et seda oleks lihtne kasutada ja täiendada.
 Мы гордимся чистым и понятным кодом, который позволяет быстро вносить изменения и развивать проект в будущем.
+
+![pilt](https://github.com/user-attachments/assets/d2b5efd7-431b-4620-900d-baa970c95cdb)
+
+![pilt](https://github.com/user-attachments/assets/d88964dd-0e55-416c-ab58-ecc0325bd821)
+
+![pilt](https://github.com/user-attachments/assets/4be6e776-1230-4a27-9ba3-143f980f7ace)
+
+![pilt](https://github.com/user-attachments/assets/d9f8b800-3672-4f8e-8a44-bf954e71f9c1)
+
