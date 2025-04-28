@@ -24,7 +24,11 @@ Kasutaja avas kategooria menüü ja valis programmist väljumiseks punkti „0�
 
 ![pilt](https://github.com/user-attachments/assets/d88964dd-0e55-416c-ab58-ecc0325bd821)
 
+Kasutaja valis kategooria „Spordiuudised“, genereeris juhusliku spordiuudise ja lisas oma „testuudise“. Seejärel keeldus kasutaja teise uudise loomisest ja programm lõppes.
+
 ![pilt](https://github.com/user-attachments/assets/4be6e776-1230-4a27-9ba3-143f980f7ace)
+
+Kasutaja valis kategooria „Majandus“ ja sai juhusliku uudise majandusest. Ta keeldus oma uudiseid lisamast ja jätkas genereerimist ning programm suleti.
 
 ![pilt](https://github.com/user-attachments/assets/d9f8b800-3672-4f8e-8a44-bf954e71f9c1)
 
