@@ -19,6 +19,7 @@ Koodi ülesehitus (eraldi funktsioonid: menüü, genereerimine, uudiste lisamine
 Meie uudisgeneraator on lihtne, hõlpsasti kasutatav ja kasutajasõbralik tööriist, mis võimaldab teil kiiresti luua juhuslikke uudiseid valitud teemal. Oleme rakenduse kujundanud nii, et seda oleks lihtne kasutada, lisada ja muuta. Rakendus on loodud nii, et seda oleks lihtne kasutada ja täiendada. Oleme uhked puhta ja selge koodi üle, mis võimaldab teil kiiresti teha muudatusi ja arendada projekti tulevikus.
 
 ![pilt](https://github.com/user-attachments/assets/d2b5efd7-431b-4620-900d-baa970c95cdb)
+
 Kasutaja avas kategooria menüü ja valis programmist väljumiseks punkti „0“. Süsteem väljus korrektselt, kuvades teate „Hüvasti!“.
 
 ![pilt](https://github.com/user-attachments/assets/d88964dd-0e55-416c-ab58-ecc0325bd821)
