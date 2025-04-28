@@ -30,5 +30,5 @@ Kasutaja valis kategooria „Spordiuudised“, genereeris juhusliku spordiuudise
 
 Kasutaja valis kategooria „Majandus“ ja sai juhusliku uudise majandusest. Ta keeldus oma uudiseid lisamast ja jätkas genereerimist ning programm suleti.
 
-![pilt](https://github.com/user-attachments/assets/d9f8b800-3672-4f8e-8a44-bf954e71f9c1)
+![pilt](https://github.com/user-attachments/assets/0ae83394-849a-48fe-9f67-f5f48622da78)
 
