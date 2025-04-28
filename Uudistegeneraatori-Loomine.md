@@ -34,3 +34,5 @@ Kasutaja valis kategooria „Majandus“ ja sai juhusliku uudise majandusest. Ta
 
 ![pilt](https://github.com/user-attachments/assets/0ae83394-849a-48fe-9f67-f5f48622da78)
 
+Kasutaja valis kategooria „Tehnoloogia“ ja lisas oma uudised. Seejärel jätkas ta uute uudiste lisamist ja valis kategooria „Spordiuudised“. Pärast teise uudise lisamist otsustas kasutaja lõpetada ja programm suleti sõnumiga „Hüvasti!“.
+
