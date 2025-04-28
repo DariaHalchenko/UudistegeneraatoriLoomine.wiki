@@ -1,4 +1,4 @@
-# Kuidas me oleme oma töös kasutanud "Extreme Programming"
+# Kuidas me oleme oma töös kasutanud "Extreme Programming (XP)"
 
 **Eeldatav Lihtsus (Assumed Simplicity):**
 Meie programm on väga lihtne. On selge, kus on menüü, kus on uudiste genereerimine, kuhu saab uudiseid lisada ja ka juhusliku kuupäeva genereerimine.
